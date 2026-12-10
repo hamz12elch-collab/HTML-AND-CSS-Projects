@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pet Shop | One-Page Website</title>
+</head>
+<body>
+
+    <!-- NAVIGATION: Each link jumps to a section using its HTML bookmark (id). -->
+    <header>
+        <h1>The Pet Shop</h1>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a> |
+            <a href="#pets">Pet Pictures</a> |
+            <a href="#videos">Videos</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. HOME PAGE SECTION -->
+        <section id="home">
+            <h2>Welcome to The Pet Shop!</h2>
+            <p>Welcome to The Pet Shop, a place to celebrate the animals
+            that make our lives brighter. Learn about different pets,
+            look at pictures, and enjoy an animal video.</p>
+            <p>Whether you love dogs, cats, or birds, there is something
+            here for every animal fan.</p>
+        </section>
+
+        <!-- 2. PICTURES SECTION -->
+        <section id="pets">
+            <h2>Meet Some Lovely Pets</h2>
+
+            <article>
+                <h3>Dogs</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600"
+                    alt="A golden dog outdoors"
+                    width="300">
+                <p>Dogs are friendly companions who enjoy playtime and walks.</p>
+            </article>
+
+            <article>
+                <h3>Cats</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600"
+                    alt="A cat looking toward the camera"
+                    width="300">
+                <p>Cats are curious pets who often enjoy exploring and relaxing.</p>
+            </article>
+
+            <article>
+                <h3>Rabbits</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=600"
+                    alt="A rabbit sitting on grass"
+                    width="300">
+                <p>Rabbits are gentle animals that need space, care, and attention.</p>
+            </article>
+        </section>
+
+        <!-- 3. VIDEO SECTION -->
+        <section id="videos">
+            <h2>Animal Video</h2>
+            <p>Watch this video featuring animals:</p>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ"
+                title="Animal video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- 4. CONTACT FORM SECTION -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Send us a message using the form below.</p>
+
+            <!-- This sample form is for the assignment; it does not send data to a server. -->
+            <form action="" method="get">
+                <p>
+                    <label for="visitor-name">Your name:</label><br>
+                    <input type="text" id="visitor-name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="visitor-email">Your email:</label><br>
+                    <input type="email" id="visitor-email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="visitor-message">Your message:</label><br>
+                    <textarea id="visitor-message" name="message" rows="5" cols="30" required></textarea>
+                </p>
+
+                <input type="submit" value="Send Message">
+            </form>
+            <p><small>Note: This demonstration form does not deliver messages.</small></p>
+        </section>
+    </main>
+
+    <!-- 5. FOOTER SECTION -->
+    <footer>
+        <p>&copy; 2026 The Pet Shop. Thanks for visiting!</p>
+        <p><a href="#home">Back to top</a></p>
+    </footer>
+
+</body>
+</html>

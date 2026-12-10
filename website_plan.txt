@@ -1,0 +1,36 @@
+ONE-PAGE WEBSITE PLAN
+Topic: The Pet Shop
+
+Purpose:
+Create a simple website for people who enjoy learning about and looking at pets.
+
+Page layout:
+1. Header and navigation
+   - Website title: The Pet Shop
+   - Bookmark links to Home, Pet Pictures, Videos, and Contact
+2. Home section
+   - Welcome heading and short introduction
+3. Pet Pictures section
+   - Pictures and short descriptions of dogs, cats, and rabbits
+4. Videos section
+   - Embedded video using an iframe
+5. Contact section
+   - Form fields for name, email, and message
+   - Submit button
+6. Footer
+   - Copyright message and back-to-top link
+
+HTML elements planned:
+<header>, <nav>, <main>, <section>, <article>, <h1>, <h2>, <h3>,
+<p>, <img>, <iframe>, <form>, <label>, <input>, <textarea>, and <footer>.
+
+Navigation bookmarks:
+- #home
+- #pets
+- #videos
+- #contact
+
+Notes:
+The contact form is a demonstration only and does not send messages to a server.
+The pictures and video are loaded from external websites, so an internet connection
+is needed to display them. This HTML file can be enhanced with CSS and JavaScript later.
